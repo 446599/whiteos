@@ -42,14 +42,14 @@
 
 在线下载失败时，在 [GitHub Releases](https://github.com/446599/whiteos/releases) 的 Assets 下载 `whiteos-X.Y.Z-full.bin`，回烧录页选择完整包。页面核对内嵌版本与完整性；已有 whiteos 选“固件更新”。1.1.2 及更早正式版没有完整 BIN，可继续在线烧录。
 
-当前已发布 whiteos 1.1.4：完善应用页拖动排序、中文拼音词组候选与分层设置，新增内置系统说明书和书籍管理；修复输入卡顿、外置系统字体下部分 EPUB 无法打开及显示问题，支持 EPUB 脚注卡片与外置每日一句句库。固件通过 GitHub Release 发布；Actions 校验并同步三份镜像、清单和更新说明到 Pages。网页识别最高正式版本，在一次操作中锁定同一版本。支持的电脑浏览器会启用两个烧录按钮，页面不会自动连接设备。
+当前已发布 whiteos 1.1.5，优化内存管理，新增 PDF 文字重排。固件通过 GitHub Release 发布，Actions 校验并同步镜像、清单和更新说明到 Pages。
 
-- [1.1.4 Release 与下载](https://github.com/446599/whiteos/releases/tag/v1.1.4)
-- [查看发布清单](./firmware/releases/v1.1.4/manifest.json)
+- [1.1.5 Release 与下载](https://github.com/446599/whiteos/releases/tag/v1.1.5)
+- [查看发布清单](./firmware/releases/v1.1.5/manifest.json)
 - [后续 Release 发布格式](./RELEASE_FORMAT.md)
 - [固件说明](./firmware/README.md) · [烧录说明](./flash/README.md)
 
-应用大小为 7,860,192 字节，内部版本为 `1.1.4`，SHA-256 为 `d1f6b246baa829ed4202137014906490f70b14d62d259474771426f3315e739f`。拼音词组候选目前以六字母以内的常用双字词为主。微信读书导入 TXT 及部分 EPUB 支持下载与离线阅读，云端进度同步仍在适配；蓝牙翻页器的实物兼容性仍待验证。网页烧录完成后，请重新插拔数据线以重启设备。
+应用大小为 8,308,592 字节，内部版本为 1.1.5，SHA-256 为 `6a829d1b5e365c18d9a4fce697e31ed2a5f4c45080247209508b71cb0c00a32c`。文字版 PDF 可按屏幕宽度和字号重排，纯扫描件沿用原版显示。网页烧录完成后，请重新插拔数据线以重启设备。
 
 烧录需要在支持 Web Serial 的电脑浏览器中通过 HTTPS 使用。普通浏览器也可以浏览介绍网页。
 
