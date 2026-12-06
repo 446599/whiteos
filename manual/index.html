@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f4ed">
-  <meta name="description" content="whiteos 小纸 Pico 中文使用说明：开机操作、Wi-Fi 与 USB 传书、EPUB/TXT/PDF 阅读、微信读书、Anki、备忘录和系统设置。">
+  <meta name="description" content="whiteos 小纸 Pico 中文使用说明：开机操作、Wi-Fi 与 USB 传书、EPUB/TXT 阅读、微信读书、Anki、备忘录和系统设置。">
   <title>whiteos 使用说明 · 小纸 Pico</title>
   <link rel="icon" href="./assets/book.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./manual.css">
@@ -30,7 +30,7 @@
             <a href="#library"><span>04</span>书架与继续阅读</a>
             <p class="toc-label">阅读与学习</p>
             <a href="#reading"><span>05</span>文字阅读与批注</a>
-            <a href="#pdf"><span>06</span>PDF 阅读</a>
+            <a href="#pdf"><span>06</span>PDF（旧版）</a>
             <a href="#weread"><span>07</span>微信读书</a>
             <a href="#anki"><span>08</span>Anki 学习</a>
             <p class="toc-label">日常与设置</p>
@@ -90,7 +90,7 @@
         <header class="chapter-heading"><span class="chapter-number">04</span><div><p class="eyebrow">YOUR LIBRARY</p><h2 id="library-title">书架与继续阅读</h2></div></header>
         <p class="chapter-lead">放好文件后，书架就是日常读书的起点。</p>
         <div class="two-columns"><article><h3>扫描与找书</h3><p>底栏点「书架」，在本地分类查看图书。左上角「扫描」重新读取 <code>books</code>；右上角「传书」进入导入页。可以搜索、排序、翻页，再点封面打开。</p><p>1.1.1 起取消了本地书架固定 128 本上限，实际数量仍受可用内存约束。扫描失败会保留原书架。</p></article><article><h3>接着上次读</h3><p>概览页点「继续阅读」，会恢复上次已保存的位置。各本书分别保存进度；换一本书不会把它们混在一起。</p><p>阅读工具的「书签」保存重要位置，应用中的「书签」提供统一入口。想回到某一章，用阅读菜单的「目录」。</p></article></div>
-        <div class="callout"><span class="callout-label">刚复制的书没有出现？</span><p>检查文件是否直接放在 <code>books</code>，扩展名是否为 EPUB / PDF / TXT，再点「扫描」。文件放进其他目录，或放在子文件夹里，都不会出现在本地书架。</p></div>
+        <div class="callout"><span class="callout-label">刚复制的书没有出现？</span><p>检查文件是否直接放在 <code>books</code>，扩展名是否为 EPUB / TXT，再点「扫描」。文件放进其他目录，或放在子文件夹里，都不会出现在本地书架。</p></div>
       </section>
 
       <section class="chapter" id="reading" data-keywords="EPUB TXT 小说 文字 阅读 字号 字体 排版 段距 行距 缩进 边距 TTF OTF 目录 章节 自动翻页 晃动翻页 动画 涟漪 水波纹 批注 收藏 划线 标记 查词 词典" aria-labelledby="reading-title">
@@ -98,18 +98,19 @@
         <p class="chapter-lead">EPUB 和 TXT 会根据你选的字号重新排版。</p>
         <div class="illustrated"><div><article><h3>中键打开四个标签</h3><ul class="plain-list"><li><strong>排版</strong>：字号、字体、字重、行距、段距、边距与段首缩进。</li><li><strong>目录</strong>：查看章节并跳转。TXT 根据可识别的章节标题生成目录，部分文本可能没有可用目录。</li><li><strong>书签</strong>：保存或重访阅读位置，也能进入「文字批注」。</li><li><strong>设置</strong>：阅读上下栏、标题字号、自动翻页、翻页动画与全刷频率等偏好。</li></ul></article><article><h3>换一种喜欢的字体</h3><p>把 TTF / OTF 放入 TF 卡的 <code>FONTS</code>，停止传书后进入「排版 → 字体」选择。没有外部字体时仍可用内置字体。</p><p>双指捏合也能调字号。字号或间距变化后，页面会重排，页数可能改变；设备尽量以原阅读位置为起点。</p></article></div><figure class="screen-figure"><a href="./assets/menu-layout.png" target="_blank" rel="noopener" aria-label="打开阅读排版截图"><img src="./assets/menu-layout.png" width="684" height="1216" alt="阅读工具排版页，底部为排版、目录、书签、设置标签" loading="lazy"></a><figcaption>阅读工具 · 排版标签<br>旧版截图，控件以设备为准</figcaption></figure></div>
         <article class="instruction"><h3>翻页动画与清残影</h3><p>「阅读工具 → 设置 → 翻页动画」可以开关动画，选择「水波纹 / 涟漪」和速度。动画在标准刷新档使用，快速档不运行动画。此设置只影响正文翻页。</p><p>墨水屏可能保留上一页的浅痕。可调整「全刷频率」，或在控制中心主动清残影。整屏短暂闪黑是清屏过程，和手机画面的刷新方式不同。</p><p class="note">自动翻页可设置间隔；晃动翻页是可选功能，不需要时保持关闭。选词或打开面板时会暂停自动翻页。</p></article>
+        <p class="note">温感刷新：正文中打开阅读菜单 → 设置。开启后按实测温度选择刷新波形，低温下翻页可能稍慢。</p>
         <article class="instruction"><h3>想记住一句话，或者查一个词</h3><ol><li>在 TXT / EPUB 正文按住文字约半秒，再拖动扩大选区。</li><li>抬手后拖动两端把手，调整选中的内容。</li><li>点「标记」「收藏」或「划线」保存，点「查词」查询本地词典。</li><li>从选区工具的「批注」，或「阅读工具 → 书签 → 文字批注」查看记录。</li></ol><p>选择限于当前可见页。每本书最多 32 条文字批注；批注保存在本机，微信读书批注也暂不上传云端。PDF 暂不支持这种文字选中。</p><details class="small-details"><summary>离线词典怎么准备？</summary><div><p>有 MDX、StarDict、CSV 或 JSON 词库时，打开 <a href="../dictionary/">网页词典转换</a>，选择文件并下载 <code>dictionary.pdict</code>，再从设备传书页的「传词典」上传。索引词典需要支持 <code>.pdict</code> 的词典优化固件，也可以复制到 <code>DICT/dictionary.pdict</code>。</p><p>准备 UTF-8 的 <code>dictionary.tsv</code>，放在 <code>DICT</code>。每行一个「词头 + 真实制表符 + 释义」，文件最大 32 MiB。设备按导入内容查找，不联网，也没有内置兜底释义。</p><pre class="code-sample"><code>hello	你好；问候语。
 reader	读者；阅读器。</code></pre><p class="note">上面仅为格式示例。制作文件时使用 Tab 制表符，不能用两个字符 <code>\t</code> 代替。英文忽略大小写；中文精确匹配，英文没有自动词形还原。</p></div></details></article>
       </section>
 
       <section class="chapter" id="pdf" data-keywords="PDF 文档 扫描件 放大 缩小 适宽 适页 跳页 密码 平移 旋转 复位" aria-labelledby="pdf-title">
-        <header class="chapter-heading"><span class="chapter-number">06</span><div><p class="eyebrow">FIXED-LAYOUT READING</p><h2 id="pdf-title">PDF 阅读</h2></div></header>
-        <p class="chapter-lead">PDF 保留原页面，字太小的时候就放大它。</p>
+        <header class="chapter-heading"><span class="chapter-number">06</span><div><p class="eyebrow">FIXED-LAYOUT READING</p><h2 id="pdf-title">PDF（仅 1.1.5 及更早）</h2></div></header>
+        <p class="chapter-lead">1.1.6 不支持 PDF。升级不会删除 TF 卡上的原文件；本节保留给使用旧版的用户。</p>
         <div class="illustrated"><div><p class="path">书架打开 PDF <span>或</span> 应用 <span>→</span> PDF</p><article><h3>用中键打开 PDF 工具</h3><ul class="plain-list"><li><strong>适整页</strong>：看完整的一页，适合先看整体。</li><li><strong>适宽</strong>：按屏幕宽度显示，正文通常更容易读。</li><li><strong>缩放 / 平移</strong>：双指捏合调整比例，放大后移动查看其他区域。</li><li><strong>跳页</strong>：输入目标页码，直接跳到那一页。</li><li><strong>旋转 / 复位 / 强刷</strong>：调整方向、恢复视图或清残影。</li></ul></article><div class="callout compact"><span class="callout-label">PDF 和 EPUB 的区别</span><p>PDF 缩放的是整张页面，不能像 EPUB 那样换字体后重排正文。扫描件、复杂图片或缺少内嵌中文字体的文档可能打开较慢、显示异常或超出容量限制。</p></div></div><figure class="screen-figure"><a href="./assets/pdf-zoom.png" target="_blank" rel="noopener" aria-label="打开 PDF 放大截图"><img src="./assets/pdf-zoom.png" width="684" height="1216" alt="PDF 放大阅读与页面工具示例" loading="lazy"></a><figcaption>PDF · 放大查看</figcaption></figure></div>
         <p class="note">加密 PDF 会要求输入密码。PDF 的位置和视图由逐书记录保存；密码输入请用屏内键盘。</p>
       </section>
 
-      <section class="chapter" id="weread" data-keywords="微信 微信读书 weread 扫码 登录 下载 会员 离线 云端 同步 冲突 阅读时间 阅读时长 估算 进度" aria-labelledby="weread-title">
+      <section class="chapter" id="weread" data-keywords="微信 微信读书 weread 扫码 登录 下载 会员 离线 云端 同步 冲突  进度" aria-labelledby="weread-title">
         <header class="chapter-heading"><span class="chapter-number">07</span><div><p class="eyebrow">CONTINUE ON PICO</p><h2 id="weread-title">微信读书</h2></div></header>
         <p class="chapter-lead">先下载授权内容，再离线读。同步位置时，由你确认方向。</p>
         <article><h3>第一次登录与下载</h3><p class="path">应用 <span>→</span> 微信读书 <span>或</span> 书架 <span>→</span> 微信读书分类 <span>→</span> 下载</p><ol class="steps compact-steps"><li><div><h4>准备网络和 TF 卡</h4><p>先在 Wi-Fi 设置中连接并保存网络。微信读书的下载内容和书架缓存在 TF 卡。</p></div></li><li><div><h4>扫码授权登录</h4><p>打开微信读书管理入口，按设备提示用手机扫码并确认。会话过期且续约失败时，需要重新扫码。</p></div></li><li><div><h4>选择书籍或章节下载</h4><p>可按书下载，或在管理页选择章节及书籍。只下载当前账号授权可读的内容；目录显示可读，不代表正文已经下载。</p></div></li><li><div><h4>回到书架离线阅读</h4><p>书架的微信读书分类显示已下载书籍。点开后使用普通阅读工具和章节目录，已下载章节可以连续翻章，切分类和续读不会自动联网。</p></div></li></ol></article>
@@ -153,11 +154,11 @@ reader	读者；阅读器。</code></pre><p class="note">上面仅为格式示�
         <header class="chapter-heading"><span class="chapter-number">12</span><div><p class="eyebrow">WHEN YOU NEED A HAND</p><h2 id="faq-title">遇到问题时</h2></div></header>
         <p class="chapter-lead">先查这一小页，很多问题都能少绕一步。</p>
         <div class="faq-list">
-          <details><summary>复制了文件，书架还是没有新书？</summary><div><p>确认 TF 卡已挂载，文件在 <code>books</code> 第一层，格式为 EPUB / PDF / TXT。点书架「扫描」。文件仅上传成功并不代表阅读器支持该格式。</p><a href="#directory">查看目录速查 ↗</a></div></details>
+          <details><summary>复制了文件，书架还是没有新书？</summary><div><p>确认 TF 卡已挂载，文件在 <code>books</code> 第一层，格式为 EPUB / TXT。点书架「扫描」。文件仅上传成功并不代表阅读器支持该格式。</p><a href="#directory">查看目录速查 ↗</a></div></details>
           <details><summary>手机连上小纸，但传书网页打不开？</summary><div><p>确认小纸停留在传书页，手机仍连接小纸热点或相同局域网。打开设备显示的实际地址，用 <code>http://</code>；不要根据旧截图猜地址。热点没有互联网，手机自动切回其他网络时需重新连接。</p><a href="#transfer">查看传书步骤 ↗</a></div></details>
           <details><summary>显示 TF 卡不可用，或者保存失败？</summary><div><p>先停止文件操作，不要在写入中拔卡。保留重要数据，检查卡是否插好、空间是否足够，再按设备提示重新读取。反复报错时，在电脑备份并检查文件系统；不要把格式化作为第一步。</p></div></details>
           <details><summary>换字体后出现方框，或者 TXT 乱码？</summary><div><p>字体可能缺少需要的字形，先换回内置字体。当前版本已改善 TXT 编码识别；仍异常时，在电脑确认并转换为 UTF-8 文本。跨章节后菜单方框也可能与旧版资源问题有关，请先核对固件版本。</p></div></details>
-          <details><summary>某一本 EPUB / PDF 打不开？</summary><div><p>先试另一本较简单的书，区分文件问题和设备状态。检查文件是否完整、PDF 是否需要密码；复杂图片、特殊 EPUB 排版、缺字体或容量超限都可能失败。退出当前书后重试，必要时在电脑重新导出较简单版本。</p></div></details>
+          <details><summary>某一本 EPUB / TXT 打不开？</summary><div><p>先试另一本较简单的书，区分文件问题和设备状态。检查文件是否完整；复杂图片、特殊 EPUB 排版、缺字体或容量超限都可能失败。退出当前书后重试，必要时在电脑重新导出较简单版本。</p></div></details>
           <details><summary>屏幕有浅痕，或者锁屏后画面一直不消失？</summary><div><p>浅痕是墨水屏残影，可强刷或调整全刷频率。清屏时闪黑是正常刷新过程。锁屏乃至关机后保留最后画面，也是墨水屏特性，单凭静止画面不能判断是否还在运行。</p></div></details>
           <details><summary>微信读书同步失败，是否已经上传？</summary><div><p>以设备结果为准。「失败」「待处理」或「未确认」都不能当作成功。检查网络、会话、授权和同步预览；若两端进度不同，先核对再选择方向。部分书籍无法可靠映射位置，当前接入不能保证所有书都同步成功。</p><a href="#weread">查看同步说明 ↗</a></div></details>
           <details><summary>Anki 提示格式不支持？</summary><div><p>回电脑 Anki 重新导出 <code>.apkg</code>，勾选兼容旧版本与包含媒体；仅改扩展名或 ZIP 内的数据库名不能转换格式。复杂模板或超过容量限制也会拒绝导入。</p><a href="#anki">查看导入步骤 ↗</a></div></details>
